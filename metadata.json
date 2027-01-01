@@ -1,0 +1,6 @@
+{
+  "name": "Velqora",
+  "description": "Offline Premium Fantasy Match-3 puzzle adventure with 10 realms, 1000 levels, crystal combos, Persian RTL & English support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
